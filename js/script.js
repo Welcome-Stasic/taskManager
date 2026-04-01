@@ -60,8 +60,6 @@ class Sprint {
   }
 }
 const sprint = new Sprint();
-console.log("Исходный массив: ", sprint.tasks);
-console.log("-------------------------------------");
 console.log("Доступные задачи: ", sprint.sprintTask());
 console.log("Отсортированные задачи: ", sprint.sortTasks());
 console.log("Нагрузка по разработчикам: ", sprint.devWorkload());
